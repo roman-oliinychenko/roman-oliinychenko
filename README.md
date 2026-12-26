@@ -4,8 +4,8 @@ I'm the founder and CEO of [New Wave Devs](https://newwavedevs.com). Since 2019 
 
 In December we counted two things in 93 open source projects that web teams build on: how many commits carry the signature of an AI tool, and how much of the code only one person knows. The data and the scripts are open.
 
-<a href="https://github.com/newwavedevs/ai-commits-in-open-source"><picture><source media="(prefers-color-scheme: dark)" srcset="ai-commits-dark.svg"><img src="ai-commits-light.svg" width="390" alt="Share of commits signed by an AI tool in 93 open source projects, from under 0.1% in early 2025 to 16.7% in the second half of 2026"></picture></a>
-<a href="https://github.com/newwavedevs/bus-factor-check"><picture><source media="(prefers-color-scheme: dark)" srcset="bus-factor-dark.svg"><img src="bus-factor-light.svg" width="390" alt="78 of 93 open source projects have a bus factor of 1 or 0"></picture></a>
+<a href="https://github.com/newwavedevs/ai-commits-in-open-source"><picture><source media="(prefers-color-scheme: dark)" srcset="ai-commits-dark.svg"><img src="ai-commits-light.svg" width="375" alt="Share of commits signed by an AI tool in 93 open source projects, from under 0.1% in early 2025 to 16.7% in the second half of 2026"></picture></a>
+<a href="https://github.com/newwavedevs/bus-factor-check"><picture><source media="(prefers-color-scheme: dark)" srcset="bus-factor-dark.svg"><img src="bus-factor-light.svg" width="375" alt="78 of 93 open source projects have a bus factor of 1 or 0"></picture></a>
 
 The AI average hides a wide gap. In the second half of 2026 half of the projects were at 3.4% or less.
 
